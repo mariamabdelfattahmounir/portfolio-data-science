@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariam Abdelfattah Mounir — Data Scientist</title>
+<meta name="description" content="Data scientist working in Python: statistics, model evaluation and analysis that non-specialists can act on. Final-year Computer Science and AI student, National Helwan University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <span class="mh-name">Mariam Abdelfattah Mounir</span>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="intro wrap">
+    <p class="kicker">Data Scientist · Cairo, Egypt</p>
+    <h1>I work on the analysis side of machine learning — <em>and I explain what it means.</em></h1>
+
+    <div class="intro-grid">
+      <p class="standfirst">
+        Final-year Computer Science &amp; Artificial Intelligence student at National Helwan University,
+        Data Science major, graduating 2027. My work runs from querying and aggregating raw data in
+        Python and SQL, through feature work and model evaluation, to presenting findings to people who
+        will not read the notebook.
+      </p>
+      <dl class="facts">
+        <div><dt>Focus</dt><dd>Statistics, model evaluation, analysis in Python</dd></div>
+        <div><dt>Core tools</dt><dd>pandas, scikit-learn, SciPy, SQL, matplotlib</dd></div>
+        <div><dt>Also</dt><dd>Hadoop MapReduce, NLP, computer vision</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="numbers">
+    <div class="wrap numbers-in">
+      <div><b>3.4M</b><span>Instacart orders mined for basket patterns</span></div>
+      <div><b>11,162</b><span>bank customers segmented with K-Means</span></div>
+      <div><b>0.9936</b><span>R² on a product price model (MAE 6.62 EGP)</span></div>
+      <div><b>3.6M</b><span>log records aggregated in MapReduce</span></div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap section">
+    <div class="sec-head">
+      <span class="sec-num">I</span>
+      <h2>Selected work</h2>
+    </div>
+
+    <ol class="work">
+
+      <li>
+        <div class="metric"><b>3.4M</b><span>orders</span></div>
+        <div class="body">
+          <h3>Food Delivery Pattern Analysis</h3>
+          <p>
+            Mined 3.4M Instacart grocery orders, applying FP-Growth association rules and PageRank over
+            the basket graph. The strongest pairing was organic bananas with organic hass avocado, at
+            lift 1.77. Customer reviews were classified with BERT-based sentiment analysis.
+          </p>
+          <p class="meta">FP-Growth · PageRank · BERT · <a href="https://github.com/mariamabdelfattahmounir/Food-Delivery-Pattern-Analysis--main" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>11,162</b><span>customers</span></div>
+        <div class="body">
+          <h3>Customer Segmentation</h3>
+          <p>
+            Segmented 11,162 bank customers with K-Means after feature scaling and PCA, choosing K by
+            silhouette score. The same project set included regression models for predicting student
+            performance.
+          </p>
+          <p class="meta">K-Means · PCA · silhouette · <a href="https://github.com/mariamabdelfattahmounir/machine-learning-models-with-different-datasets-project" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>0.9936</b><span>R²</span></div>
+        <div class="body">
+          <h3>Image-Based Product Price Recognition</h3>
+          <p>
+            Trained an XGBRegressor on product features to predict grocery prices, reaching R² 0.9936
+            with an MAE of 6.62 EGP.
+          </p>
+          <p class="meta">XGBoost · feature engineering · <a href="https://github.com/mariamabdelfattahmounir/Image-Based-Product-Price-Recognition-System-main" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>3.6M</b><span>records</span></div>
+        <div class="body">
+          <h3>Hadoop MapReduce Log &amp; Employee Analytics</h3>
+          <p>
+            Wrote Java MapReduce jobs with a custom partitioner and Distributed Cache to aggregate 3.6M
+            log records, plus employee salary analysis: totals, averages and request statistics at scale.
+          </p>
+          <p class="meta">Hadoop · Java · MapReduce · <a href="https://github.com/mariamabdelfattahmounir/mapreduce-log-and-employee-analytics-main" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>9,994</b><span>orders</span></div>
+        <div class="body">
+          <h3>E-commerce Data Analysis &amp; Visualization</h3>
+          <p>
+            Analyzed 9,994 retail orders and built a Dash dashboard on sales, profit and discount
+            patterns, so the findings could be read without opening the notebook.
+          </p>
+          <p class="meta">pandas · Plotly · Dash · <a href="https://github.com/mariamabdelfattahmounir/E-commerce-Data-analysis-and-visualization-project-main" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>OCR</b><span>+ retrieval</span></div>
+        <div class="body">
+          <h3>Legal Document Intelligence System</h3>
+          <p>
+            Independently planned and built an OCR- and RAG-powered system that parses large agreements
+            into structured clauses and date fields, with a human-review step and document-based Q&amp;A.
+          </p>
+          <p class="meta">Python · OCR · RAG · knowledge bases</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>87,000</b><span>images</span></div>
+        <div class="body">
+          <h3>ASL Alphabet Recognition</h3>
+          <p>
+            Trained a MobileNet classifier across 29 American Sign Language classes on 87,000 images,
+            after preprocessing the dataset.
+          </p>
+          <p class="meta">MobileNet · Keras · <a href="https://github.com/mariamabdelfattahmounir/Sign-Language-Fingerspelling-Assistant-ASL-Alphabet-Project" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+      <li>
+        <div class="metric"><b>U-Net</b><span>segmentation</span></div>
+        <div class="body">
+          <h3>MRI Brain Tumor Detection</h3>
+          <p>
+            Trained CNN tumor detection and U-Net segmentation models on DICOM volumes, with volume
+            analysis and NLP-assisted report generation.
+          </p>
+          <p class="meta">CNN · U-Net · DICOM · <a href="https://github.com/mariamabdelfattahmounir/Tumor-Detection-System-Project" target="_blank" rel="noopener">code ↗</a></p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <section id="skills" class="section section-tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">II</span>
+        <h2>Skills</h2>
+      </div>
+      <table class="spec">
+        <tbody>
+          <tr><th>Programming &amp; data</th><td>Python · SQL · Java · JavaScript · pandas · NumPy · scikit-learn · SciPy</td></tr>
+          <tr><th>Statistics &amp; evaluation</th><td>Descriptive statistics · correlation analysis · cross-validation · ROC-AUC · F1 · MAE · RMSE · R²</td></tr>
+          <tr><th>Machine learning</th><td>K-Means · DBSCAN · PCA · logistic regression · random forest · XGBoost · feature scaling · SMOTE</td></tr>
+          <tr><th>Mining &amp; visualization</th><td>FP-Growth · association rules · PageRank · matplotlib · seaborn · Plotly · Dash</td></tr>
+          <tr><th>NLP, vision &amp; tools</th><td>BERT · TensorFlow · Keras · ResNet50 · OpenCV · Hadoop MapReduce · MongoDB · Git · Linux</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="background" class="wrap section">
+    <div class="sec-head">
+      <span class="sec-num">III</span>
+      <h2>Training &amp; education</h2>
+    </div>
+
+    <div class="bg-grid">
+      <div>
+        <h3 class="sub">Training &amp; industry exposure</h3>
+        <ol class="entries">
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <h4>AI Training</h4>
+              <p>Industry exposure to the organization's AI environment, technical operations and hosting infrastructure.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <h4>Digital Egypt Builders Initiative (DEBI)</h4>
+              <p>Six to seven month Deep Learning &amp; AI track in machine learning, deep learning and generative AI, with applied projects.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <h4>National Telecommunication Institute (NTI) — NLP</h4>
+              <p>21 hours of focused NLP training; the Calories &amp; Nutrition Chatbot was the applied project.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div>
+        <h3 class="sub">Education</h3>
+        <div class="entry-plain">
+          <h4>B.Sc. Computer Science &amp; Artificial Intelligence</h4>
+          <p>Data Science major · National Helwan University</p>
+          <p class="year-line">Expected 2027</p>
+        </div>
+
+        <h3 class="sub mt">Certifications</h3>
+        <ul class="certs">
+          <li><b>NTI</b> MEAN Full-Stack Development <span>2025</span></li>
+          <li><b>ITI</b> Web Development with .NET, 120 hours <span>2025</span></li>
+          <li><b>DataCamp</b> Python, Machine Learning, SQL, Java OOP</li>
+        </ul>
+
+        <h3 class="sub mt">Achievement</h3>
+        <div class="entry-plain">
+          <h4>ICPC — Competitive Programming</h4>
+          <p>Team contestant, two consecutive years</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="kicker">Contact</p>
+      <h2>Looking for a data science internship or junior role.</h2>
+      <a class="contact-mail" href="mailto:mariam3abdelfattah@gmail.com">mariam3abdelfattah@gmail.com</a>
+      <p class="contact-links">
+        <a href="https://github.com/mariamabdelfattahmounir" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/mariam-abdelfattah-mounir-9b1665226" target="_blank" rel="noopener">LinkedIn</a>
+        <span>Cairo, Egypt</span>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <span>Mariam Abdelfattah Mounir</span>
+    <span>Data Scientist — Cairo, Egypt</span>
+  </div>
+</footer>
+
+</body>
+</html>
